@@ -1,0 +1,131 @@
+:root {
+    --brand-primary: #1e3a8a;
+    --brand-primary-light: #2563eb;
+    --brand-accent: #0f766e;
+    --surface-bg: #f1f5f9;
+    --card-border: #e2e8f0;
+    --text-muted: #64748b;
+}
+
+body {
+    background-color: var(--surface-bg);
+    color: #0f172a;
+    font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+}
+
+.navbar-library {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+    box-shadow: 0 2px 12px rgba(15, 23, 42, 0.15);
+}
+
+.login-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0f766e 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.35);
+    overflow: hidden;
+}
+
+.login-header {
+    background: #ffffff;
+    padding: 2rem 2rem 0.5rem;
+    text-align: center;
+}
+
+.brand-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 0.9rem;
+    background: linear-gradient(135deg, #1e3a8a, #2563eb);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    margin-bottom: 0.9rem;
+    box-shadow: 0 8px 18px rgba(37, 99, 235, 0.3);
+}
+
+.stat-card {
+    border: 1px solid var(--card-border);
+    border-radius: 0.85rem;
+    background: #ffffff;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.stat-icon {
+    width: 46px;
+    height: 46px;
+    border-radius: 0.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.content-card {
+    border: 1px solid var(--card-border);
+    border-radius: 0.9rem;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+.table thead th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid var(--card-border);
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+}
+
+.demo-creds {
+    background-color: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 0.65rem;
+    font-size: 0.82rem;
+}
+
+.role-badge-admin {
+    background-color: #fef3c7;
+    color: #92400e;
+    border: 1px solid #fcd34d;
+}
+
+.role-badge-student {
+    background-color: #dbeafe;
+    color: #1e40af;
+    border: 1px solid #93c5fd;
+}
+
+.error-icon-circle {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
